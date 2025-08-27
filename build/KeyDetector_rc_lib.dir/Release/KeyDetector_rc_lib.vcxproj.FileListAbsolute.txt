@@ -1,0 +1,1 @@
+D:\AlpacaBarn\Tools\keydetector_vst3\build\KeyDetector_rc_lib.dir\Release\KeyDetector_rc_lib.lib

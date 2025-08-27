@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\AlpacaBarn\Tools\keydetector_vst3\build\CMakeFiles\a60836579aacda199313a714e5bc2c20\KeyDetector_resources.rc.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\AlpacaBarn\Tools\keydetector_vst3\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="D:\AlpacaBarn\Tools\keydetector_vst3\build\KeyDetector_artefacts\JuceLibraryCode\KeyDetector_resources.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{C736CD76-DC2D-36FA-804D-08C8E9606996}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{719DAAEE-3685-30A6-AB03-522FE0CB5C6E}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

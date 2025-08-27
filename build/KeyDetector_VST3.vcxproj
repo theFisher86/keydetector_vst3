@@ -1,0 +1,463 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{BC765560-0F29-3770-8E37-BEECCBD6F684}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.19041.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>KeyDetector_VST3</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\AlpacaBarn\Tools\keydetector_vst3\build\KeyDetector_artefacts\Debug\VST3\KeyDetector.vst3\Contents\x86_64-win\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">KeyDetector_VST3.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">KeyDetector</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.vst3</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\AlpacaBarn\Tools\keydetector_vst3\build\KeyDetector_artefacts\Release\VST3\KeyDetector.vst3\Contents\x86_64-win\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">KeyDetector_VST3.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">KeyDetector</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.vst3</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\AlpacaBarn\Tools\keydetector_vst3\build\KeyDetector_artefacts\MinSizeRel\VST3\KeyDetector.vst3\Contents\x86_64-win\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">KeyDetector_VST3.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">KeyDetector</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.vst3</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\AlpacaBarn\Tools\keydetector_vst3\build\KeyDetector_artefacts\RelWithDebInfo\VST3\KeyDetector.vst3\Contents\x86_64-win\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">KeyDetector_VST3.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">KeyDetector</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.vst3</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</GenerateManifest>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\AlpacaBarn\Tools\keydetector_vst3\build\KeyDetector_artefacts\JuceLibraryCode;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\VST3_SDK;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\lv2;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\serd;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\sord;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\sord\src;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\sratom;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\lilv;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\lilv\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;JUCE_GLOBAL_MODULE_SETTINGS_INCLUDED=1;DEBUG=1;_DEBUG=1;JucePlugin_IsSynth=0;JucePlugin_ManufacturerCode=0x59636d70;JucePlugin_Manufacturer="Fishco";JucePlugin_ManufacturerWebsite="";JucePlugin_ManufacturerEmail="";JucePlugin_PluginCode=0x4b796474;JucePlugin_ProducesMidiOutput=0;JucePlugin_IsMidiEffect=0;JucePlugin_WantsMidiInput=0;JucePlugin_EditorRequiresKeyboardFocus=0;JucePlugin_Name="KeyDetector";JucePlugin_Desc="KeyDetector";JucePlugin_Version=0.1.0;JucePlugin_VersionString="0.1.0";JucePlugin_VersionCode=0x100;JucePlugin_VSTUniqueID=JucePlugin_PluginCode;JucePlugin_VSTCategory=kPlugCategEffect;JucePlugin_Vst3Category="Fx";JucePlugin_AUMainType='aufx';JucePlugin_AUSubType=JucePlugin_PluginCode;JucePlugin_AUExportPrefix=KeyDetectorAU;JucePlugin_AUExportPrefixQuoted="KeyDetectorAU";JucePlugin_AUManufacturerCode=JucePlugin_ManufacturerCode;JucePlugin_CFBundleIdentifier=com.fishco.keydetector;JucePlugin_AAXIdentifier=com.fishco.keydetector;JucePlugin_AAXManufacturerCode=JucePlugin_ManufacturerCode;JucePlugin_AAXProductId=JucePlugin_PluginCode;JucePlugin_AAXCategory=0;JucePlugin_AAXDisableBypass=0;JucePlugin_AAXDisableMultiMono=0;JucePlugin_VSTNumMidiInputs=16;JucePlugin_VSTNumMidiOutputs=16;JucePlugin_Enable_ARA=0;JucePlugin_ARAFactoryID="com.fishco.keydetector.arafactory.0.1.0";JucePlugin_ARADocumentArchiveID="com.fishco.keydetector.aradocumentarchive.1";JucePlugin_ARACompatibleArchiveIDs="";JucePlugin_ARAContentTypes=0;JucePlugin_ARATransformationFlags=0;JucePlugin_VST3CanReplaceVST2=0;JUCE_FORCE_USE_LEGACY_PARAM_IDS=0;JUCE_VST3_CAN_REPLACE_VST2=0;JUCE_MODULE_AVAILABLE_juce_audio_plugin_client=1;JUCE_MODULE_AVAILABLE_juce_audio_processors=1;JUCE_MODULE_AVAILABLE_juce_gui_extra=1;JUCE_MODULE_AVAILABLE_juce_gui_basics=1;JUCE_MODULE_AVAILABLE_juce_graphics=1;JUCE_MODULE_AVAILABLE_juce_events=1;JUCE_MODULE_AVAILABLE_juce_core=1;JUCE_MODULE_AVAILABLE_juce_data_structures=1;JUCE_MODULE_AVAILABLE_juce_audio_basics=1;JUCE_MODULE_AVAILABLE_juce_audio_devices=1;JUCE_MODULE_AVAILABLE_juce_audio_formats=1;JUCE_MODULE_AVAILABLE_juce_dsp=1;JUCE_STANDALONE_APPLICATION=JucePlugin_Build_Standalone;JucePlugin_Build_AU=0;JucePlugin_Build_AUv3=0;JucePlugin_Build_AAX=0;JucePlugin_Build_LV2=0;JucePlugin_Build_Standalone=0;JucePlugin_Build_Unity=0;JucePlugin_Build_VST=0;JucePlugin_Build_VST3=1;CMAKE_INTDIR="Debug";KeyDetector_VST3_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;JUCE_GLOBAL_MODULE_SETTINGS_INCLUDED=1;DEBUG=1;_DEBUG=1;JucePlugin_IsSynth=0;JucePlugin_ManufacturerCode=0x59636d70;JucePlugin_Manufacturer=\"Fishco\";JucePlugin_ManufacturerWebsite=\"\";JucePlugin_ManufacturerEmail=\"\";JucePlugin_PluginCode=0x4b796474;JucePlugin_ProducesMidiOutput=0;JucePlugin_IsMidiEffect=0;JucePlugin_WantsMidiInput=0;JucePlugin_EditorRequiresKeyboardFocus=0;JucePlugin_Name=\"KeyDetector\";JucePlugin_Desc=\"KeyDetector\";JucePlugin_Version=0.1.0;JucePlugin_VersionString=\"0.1.0\";JucePlugin_VersionCode=0x100;JucePlugin_VSTUniqueID=JucePlugin_PluginCode;JucePlugin_VSTCategory=kPlugCategEffect;JucePlugin_Vst3Category=\"Fx\";JucePlugin_AUMainType='aufx';JucePlugin_AUSubType=JucePlugin_PluginCode;JucePlugin_AUExportPrefix=KeyDetectorAU;JucePlugin_AUExportPrefixQuoted=\"KeyDetectorAU\";JucePlugin_AUManufacturerCode=JucePlugin_ManufacturerCode;JucePlugin_CFBundleIdentifier=com.fishco.keydetector;JucePlugin_AAXIdentifier=com.fishco.keydetector;JucePlugin_AAXManufacturerCode=JucePlugin_ManufacturerCode;JucePlugin_AAXProductId=JucePlugin_PluginCode;JucePlugin_AAXCategory=0;JucePlugin_AAXDisableBypass=0;JucePlugin_AAXDisableMultiMono=0;JucePlugin_VSTNumMidiInputs=16;JucePlugin_VSTNumMidiOutputs=16;JucePlugin_Enable_ARA=0;JucePlugin_ARAFactoryID=\"com.fishco.keydetector.arafactory.0.1.0\";JucePlugin_ARADocumentArchiveID=\"com.fishco.keydetector.aradocumentarchive.1\";JucePlugin_ARACompatibleArchiveIDs=\"\";JucePlugin_ARAContentTypes=0;JucePlugin_ARATransformationFlags=0;JucePlugin_VST3CanReplaceVST2=0;JUCE_FORCE_USE_LEGACY_PARAM_IDS=0;JUCE_VST3_CAN_REPLACE_VST2=0;JUCE_MODULE_AVAILABLE_juce_audio_plugin_client=1;JUCE_MODULE_AVAILABLE_juce_audio_processors=1;JUCE_MODULE_AVAILABLE_juce_gui_extra=1;JUCE_MODULE_AVAILABLE_juce_gui_basics=1;JUCE_MODULE_AVAILABLE_juce_graphics=1;JUCE_MODULE_AVAILABLE_juce_events=1;JUCE_MODULE_AVAILABLE_juce_core=1;JUCE_MODULE_AVAILABLE_juce_data_structures=1;JUCE_MODULE_AVAILABLE_juce_audio_basics=1;JUCE_MODULE_AVAILABLE_juce_audio_devices=1;JUCE_MODULE_AVAILABLE_juce_audio_formats=1;JUCE_MODULE_AVAILABLE_juce_dsp=1;JUCE_STANDALONE_APPLICATION=JucePlugin_Build_Standalone;JucePlugin_Build_AU=0;JucePlugin_Build_AUv3=0;JucePlugin_Build_AAX=0;JucePlugin_Build_LV2=0;JucePlugin_Build_Standalone=0;JucePlugin_Build_Unity=0;JucePlugin_Build_VST=0;JucePlugin_Build_VST3=1;CMAKE_INTDIR=\"Debug\";KeyDetector_VST3_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\AlpacaBarn\Tools\keydetector_vst3\build\KeyDetector_artefacts\JuceLibraryCode;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\VST3_SDK;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\lv2;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\serd;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\sord;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\sord\src;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\sratom;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\lilv;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\lilv\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\AlpacaBarn\Tools\keydetector_vst3\build\KeyDetector_artefacts\JuceLibraryCode;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\VST3_SDK;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\lv2;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\serd;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\sord;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\sord\src;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\sratom;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\lilv;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\lilv\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message>	</Message>
+      <Command>setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E echo "removing moduleinfo.json"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E remove -f D:/AlpacaBarn/Tools/keydetector_vst3/build/KeyDetector_artefacts/Debug/VST3/KeyDetector.vst3/Contents/moduleinfo.json D:/AlpacaBarn/Tools/keydetector_vst3/build/KeyDetector_artefacts/Debug/VST3/KeyDetector.vst3/Contents/Resources/moduleinfo.json
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E echo "creating D:/AlpacaBarn/Tools/keydetector_vst3/build/KeyDetector_artefacts/Debug/VST3/KeyDetector.vst3/Contents/Resources/moduleinfo.json"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory D:/AlpacaBarn/Tools/keydetector_vst3/build/KeyDetector_artefacts/Debug/VST3/KeyDetector.vst3/Contents/Resources
+if %errorlevel% neq 0 goto :cmEnd
+Debug\juce_vst3_helper.exe -create -version 0.1.0 -path D:/AlpacaBarn/Tools/keydetector_vst3/build/KeyDetector_artefacts/Debug/VST3/KeyDetector.vst3 -output D:/AlpacaBarn/Tools/keydetector_vst3/build/KeyDetector_artefacts/Debug/VST3/KeyDetector.vst3/Contents/Resources/moduleinfo.json
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>KeyDetector_artefacts\Debug\KeyDetector_SharedCode.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_audio_plugin_client/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_audio_plugin_client/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_audio_processors/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_audio_processors/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_gui_extra/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_gui_extra/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_gui_basics/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_gui_basics/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_graphics/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_graphics/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_events/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_events/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_core/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_core/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_data_structures/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_data_structures/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_audio_basics/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_audio_basics/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_audio_devices/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_audio_devices/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_audio_formats/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_audio_formats/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_dsp/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_dsp/libs/VisualStudio2019/x64/MDd/$(Configuration);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>D:/AlpacaBarn/Tools/keydetector_vst3/build/KeyDetector_artefacts/Debug/VST3/KeyDetector.lib</ImportLibrary>
+      <ProgramDataBaseFile>D:/AlpacaBarn/Tools/keydetector_vst3/build/KeyDetector_artefacts/Debug/VST3/KeyDetector.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\AlpacaBarn\Tools\keydetector_vst3\build\KeyDetector_artefacts\JuceLibraryCode;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\VST3_SDK;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\lv2;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\serd;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\sord;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\sord\src;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\sratom;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\lilv;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\lilv\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;JUCE_GLOBAL_MODULE_SETTINGS_INCLUDED=1;NDEBUG=1;_NDEBUG=1;JucePlugin_IsSynth=0;JucePlugin_ManufacturerCode=0x59636d70;JucePlugin_Manufacturer="Fishco";JucePlugin_ManufacturerWebsite="";JucePlugin_ManufacturerEmail="";JucePlugin_PluginCode=0x4b796474;JucePlugin_ProducesMidiOutput=0;JucePlugin_IsMidiEffect=0;JucePlugin_WantsMidiInput=0;JucePlugin_EditorRequiresKeyboardFocus=0;JucePlugin_Name="KeyDetector";JucePlugin_Desc="KeyDetector";JucePlugin_Version=0.1.0;JucePlugin_VersionString="0.1.0";JucePlugin_VersionCode=0x100;JucePlugin_VSTUniqueID=JucePlugin_PluginCode;JucePlugin_VSTCategory=kPlugCategEffect;JucePlugin_Vst3Category="Fx";JucePlugin_AUMainType='aufx';JucePlugin_AUSubType=JucePlugin_PluginCode;JucePlugin_AUExportPrefix=KeyDetectorAU;JucePlugin_AUExportPrefixQuoted="KeyDetectorAU";JucePlugin_AUManufacturerCode=JucePlugin_ManufacturerCode;JucePlugin_CFBundleIdentifier=com.fishco.keydetector;JucePlugin_AAXIdentifier=com.fishco.keydetector;JucePlugin_AAXManufacturerCode=JucePlugin_ManufacturerCode;JucePlugin_AAXProductId=JucePlugin_PluginCode;JucePlugin_AAXCategory=0;JucePlugin_AAXDisableBypass=0;JucePlugin_AAXDisableMultiMono=0;JucePlugin_VSTNumMidiInputs=16;JucePlugin_VSTNumMidiOutputs=16;JucePlugin_Enable_ARA=0;JucePlugin_ARAFactoryID="com.fishco.keydetector.arafactory.0.1.0";JucePlugin_ARADocumentArchiveID="com.fishco.keydetector.aradocumentarchive.1";JucePlugin_ARACompatibleArchiveIDs="";JucePlugin_ARAContentTypes=0;JucePlugin_ARATransformationFlags=0;JucePlugin_VST3CanReplaceVST2=0;JUCE_FORCE_USE_LEGACY_PARAM_IDS=0;JUCE_VST3_CAN_REPLACE_VST2=0;JUCE_MODULE_AVAILABLE_juce_audio_plugin_client=1;JUCE_MODULE_AVAILABLE_juce_audio_processors=1;JUCE_MODULE_AVAILABLE_juce_gui_extra=1;JUCE_MODULE_AVAILABLE_juce_gui_basics=1;JUCE_MODULE_AVAILABLE_juce_graphics=1;JUCE_MODULE_AVAILABLE_juce_events=1;JUCE_MODULE_AVAILABLE_juce_core=1;JUCE_MODULE_AVAILABLE_juce_data_structures=1;JUCE_MODULE_AVAILABLE_juce_audio_basics=1;JUCE_MODULE_AVAILABLE_juce_audio_devices=1;JUCE_MODULE_AVAILABLE_juce_audio_formats=1;JUCE_MODULE_AVAILABLE_juce_dsp=1;JUCE_STANDALONE_APPLICATION=JucePlugin_Build_Standalone;JucePlugin_Build_AU=0;JucePlugin_Build_AUv3=0;JucePlugin_Build_AAX=0;JucePlugin_Build_LV2=0;JucePlugin_Build_Standalone=0;JucePlugin_Build_Unity=0;JucePlugin_Build_VST=0;JucePlugin_Build_VST3=1;CMAKE_INTDIR="Release";KeyDetector_VST3_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;JUCE_GLOBAL_MODULE_SETTINGS_INCLUDED=1;NDEBUG=1;_NDEBUG=1;JucePlugin_IsSynth=0;JucePlugin_ManufacturerCode=0x59636d70;JucePlugin_Manufacturer=\"Fishco\";JucePlugin_ManufacturerWebsite=\"\";JucePlugin_ManufacturerEmail=\"\";JucePlugin_PluginCode=0x4b796474;JucePlugin_ProducesMidiOutput=0;JucePlugin_IsMidiEffect=0;JucePlugin_WantsMidiInput=0;JucePlugin_EditorRequiresKeyboardFocus=0;JucePlugin_Name=\"KeyDetector\";JucePlugin_Desc=\"KeyDetector\";JucePlugin_Version=0.1.0;JucePlugin_VersionString=\"0.1.0\";JucePlugin_VersionCode=0x100;JucePlugin_VSTUniqueID=JucePlugin_PluginCode;JucePlugin_VSTCategory=kPlugCategEffect;JucePlugin_Vst3Category=\"Fx\";JucePlugin_AUMainType='aufx';JucePlugin_AUSubType=JucePlugin_PluginCode;JucePlugin_AUExportPrefix=KeyDetectorAU;JucePlugin_AUExportPrefixQuoted=\"KeyDetectorAU\";JucePlugin_AUManufacturerCode=JucePlugin_ManufacturerCode;JucePlugin_CFBundleIdentifier=com.fishco.keydetector;JucePlugin_AAXIdentifier=com.fishco.keydetector;JucePlugin_AAXManufacturerCode=JucePlugin_ManufacturerCode;JucePlugin_AAXProductId=JucePlugin_PluginCode;JucePlugin_AAXCategory=0;JucePlugin_AAXDisableBypass=0;JucePlugin_AAXDisableMultiMono=0;JucePlugin_VSTNumMidiInputs=16;JucePlugin_VSTNumMidiOutputs=16;JucePlugin_Enable_ARA=0;JucePlugin_ARAFactoryID=\"com.fishco.keydetector.arafactory.0.1.0\";JucePlugin_ARADocumentArchiveID=\"com.fishco.keydetector.aradocumentarchive.1\";JucePlugin_ARACompatibleArchiveIDs=\"\";JucePlugin_ARAContentTypes=0;JucePlugin_ARATransformationFlags=0;JucePlugin_VST3CanReplaceVST2=0;JUCE_FORCE_USE_LEGACY_PARAM_IDS=0;JUCE_VST3_CAN_REPLACE_VST2=0;JUCE_MODULE_AVAILABLE_juce_audio_plugin_client=1;JUCE_MODULE_AVAILABLE_juce_audio_processors=1;JUCE_MODULE_AVAILABLE_juce_gui_extra=1;JUCE_MODULE_AVAILABLE_juce_gui_basics=1;JUCE_MODULE_AVAILABLE_juce_graphics=1;JUCE_MODULE_AVAILABLE_juce_events=1;JUCE_MODULE_AVAILABLE_juce_core=1;JUCE_MODULE_AVAILABLE_juce_data_structures=1;JUCE_MODULE_AVAILABLE_juce_audio_basics=1;JUCE_MODULE_AVAILABLE_juce_audio_devices=1;JUCE_MODULE_AVAILABLE_juce_audio_formats=1;JUCE_MODULE_AVAILABLE_juce_dsp=1;JUCE_STANDALONE_APPLICATION=JucePlugin_Build_Standalone;JucePlugin_Build_AU=0;JucePlugin_Build_AUv3=0;JucePlugin_Build_AAX=0;JucePlugin_Build_LV2=0;JucePlugin_Build_Standalone=0;JucePlugin_Build_Unity=0;JucePlugin_Build_VST=0;JucePlugin_Build_VST3=1;CMAKE_INTDIR=\"Release\";KeyDetector_VST3_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\AlpacaBarn\Tools\keydetector_vst3\build\KeyDetector_artefacts\JuceLibraryCode;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\VST3_SDK;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\lv2;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\serd;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\sord;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\sord\src;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\sratom;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\lilv;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\lilv\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\AlpacaBarn\Tools\keydetector_vst3\build\KeyDetector_artefacts\JuceLibraryCode;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\VST3_SDK;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\lv2;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\serd;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\sord;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\sord\src;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\sratom;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\lilv;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\lilv\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message>	</Message>
+      <Command>setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E echo "removing moduleinfo.json"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E remove -f D:/AlpacaBarn/Tools/keydetector_vst3/build/KeyDetector_artefacts/Release/VST3/KeyDetector.vst3/Contents/moduleinfo.json D:/AlpacaBarn/Tools/keydetector_vst3/build/KeyDetector_artefacts/Release/VST3/KeyDetector.vst3/Contents/Resources/moduleinfo.json
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E echo "creating D:/AlpacaBarn/Tools/keydetector_vst3/build/KeyDetector_artefacts/Release/VST3/KeyDetector.vst3/Contents/Resources/moduleinfo.json"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory D:/AlpacaBarn/Tools/keydetector_vst3/build/KeyDetector_artefacts/Release/VST3/KeyDetector.vst3/Contents/Resources
+if %errorlevel% neq 0 goto :cmEnd
+Release\juce_vst3_helper.exe -create -version 0.1.0 -path D:/AlpacaBarn/Tools/keydetector_vst3/build/KeyDetector_artefacts/Release/VST3/KeyDetector.vst3 -output D:/AlpacaBarn/Tools/keydetector_vst3/build/KeyDetector_artefacts/Release/VST3/KeyDetector.vst3/Contents/Resources/moduleinfo.json
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>KeyDetector_artefacts\Release\KeyDetector_SharedCode.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_audio_plugin_client/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_audio_plugin_client/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_audio_processors/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_audio_processors/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_gui_extra/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_gui_extra/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_gui_basics/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_gui_basics/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_graphics/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_graphics/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_events/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_events/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_core/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_core/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_data_structures/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_data_structures/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_audio_basics/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_audio_basics/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_audio_devices/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_audio_devices/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_audio_formats/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_audio_formats/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_dsp/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_dsp/libs/VisualStudio2019/x64/MDd/$(Configuration);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>D:/AlpacaBarn/Tools/keydetector_vst3/build/KeyDetector_artefacts/Release/VST3/KeyDetector.lib</ImportLibrary>
+      <ProgramDataBaseFile>D:/AlpacaBarn/Tools/keydetector_vst3/build/KeyDetector_artefacts/Release/VST3/KeyDetector.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\AlpacaBarn\Tools\keydetector_vst3\build\KeyDetector_artefacts\JuceLibraryCode;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\VST3_SDK;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\lv2;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\serd;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\sord;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\sord\src;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\sratom;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\lilv;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\lilv\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;JUCE_GLOBAL_MODULE_SETTINGS_INCLUDED=1;NDEBUG=1;_NDEBUG=1;JucePlugin_IsSynth=0;JucePlugin_ManufacturerCode=0x59636d70;JucePlugin_Manufacturer="Fishco";JucePlugin_ManufacturerWebsite="";JucePlugin_ManufacturerEmail="";JucePlugin_PluginCode=0x4b796474;JucePlugin_ProducesMidiOutput=0;JucePlugin_IsMidiEffect=0;JucePlugin_WantsMidiInput=0;JucePlugin_EditorRequiresKeyboardFocus=0;JucePlugin_Name="KeyDetector";JucePlugin_Desc="KeyDetector";JucePlugin_Version=0.1.0;JucePlugin_VersionString="0.1.0";JucePlugin_VersionCode=0x100;JucePlugin_VSTUniqueID=JucePlugin_PluginCode;JucePlugin_VSTCategory=kPlugCategEffect;JucePlugin_Vst3Category="Fx";JucePlugin_AUMainType='aufx';JucePlugin_AUSubType=JucePlugin_PluginCode;JucePlugin_AUExportPrefix=KeyDetectorAU;JucePlugin_AUExportPrefixQuoted="KeyDetectorAU";JucePlugin_AUManufacturerCode=JucePlugin_ManufacturerCode;JucePlugin_CFBundleIdentifier=com.fishco.keydetector;JucePlugin_AAXIdentifier=com.fishco.keydetector;JucePlugin_AAXManufacturerCode=JucePlugin_ManufacturerCode;JucePlugin_AAXProductId=JucePlugin_PluginCode;JucePlugin_AAXCategory=0;JucePlugin_AAXDisableBypass=0;JucePlugin_AAXDisableMultiMono=0;JucePlugin_VSTNumMidiInputs=16;JucePlugin_VSTNumMidiOutputs=16;JucePlugin_Enable_ARA=0;JucePlugin_ARAFactoryID="com.fishco.keydetector.arafactory.0.1.0";JucePlugin_ARADocumentArchiveID="com.fishco.keydetector.aradocumentarchive.1";JucePlugin_ARACompatibleArchiveIDs="";JucePlugin_ARAContentTypes=0;JucePlugin_ARATransformationFlags=0;JucePlugin_VST3CanReplaceVST2=0;JUCE_FORCE_USE_LEGACY_PARAM_IDS=0;JUCE_VST3_CAN_REPLACE_VST2=0;JUCE_MODULE_AVAILABLE_juce_audio_plugin_client=1;JUCE_MODULE_AVAILABLE_juce_audio_processors=1;JUCE_MODULE_AVAILABLE_juce_gui_extra=1;JUCE_MODULE_AVAILABLE_juce_gui_basics=1;JUCE_MODULE_AVAILABLE_juce_graphics=1;JUCE_MODULE_AVAILABLE_juce_events=1;JUCE_MODULE_AVAILABLE_juce_core=1;JUCE_MODULE_AVAILABLE_juce_data_structures=1;JUCE_MODULE_AVAILABLE_juce_audio_basics=1;JUCE_MODULE_AVAILABLE_juce_audio_devices=1;JUCE_MODULE_AVAILABLE_juce_audio_formats=1;JUCE_MODULE_AVAILABLE_juce_dsp=1;JUCE_STANDALONE_APPLICATION=JucePlugin_Build_Standalone;JucePlugin_Build_AU=0;JucePlugin_Build_AUv3=0;JucePlugin_Build_AAX=0;JucePlugin_Build_LV2=0;JucePlugin_Build_Standalone=0;JucePlugin_Build_Unity=0;JucePlugin_Build_VST=0;JucePlugin_Build_VST3=1;CMAKE_INTDIR="MinSizeRel";KeyDetector_VST3_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;JUCE_GLOBAL_MODULE_SETTINGS_INCLUDED=1;NDEBUG=1;_NDEBUG=1;JucePlugin_IsSynth=0;JucePlugin_ManufacturerCode=0x59636d70;JucePlugin_Manufacturer=\"Fishco\";JucePlugin_ManufacturerWebsite=\"\";JucePlugin_ManufacturerEmail=\"\";JucePlugin_PluginCode=0x4b796474;JucePlugin_ProducesMidiOutput=0;JucePlugin_IsMidiEffect=0;JucePlugin_WantsMidiInput=0;JucePlugin_EditorRequiresKeyboardFocus=0;JucePlugin_Name=\"KeyDetector\";JucePlugin_Desc=\"KeyDetector\";JucePlugin_Version=0.1.0;JucePlugin_VersionString=\"0.1.0\";JucePlugin_VersionCode=0x100;JucePlugin_VSTUniqueID=JucePlugin_PluginCode;JucePlugin_VSTCategory=kPlugCategEffect;JucePlugin_Vst3Category=\"Fx\";JucePlugin_AUMainType='aufx';JucePlugin_AUSubType=JucePlugin_PluginCode;JucePlugin_AUExportPrefix=KeyDetectorAU;JucePlugin_AUExportPrefixQuoted=\"KeyDetectorAU\";JucePlugin_AUManufacturerCode=JucePlugin_ManufacturerCode;JucePlugin_CFBundleIdentifier=com.fishco.keydetector;JucePlugin_AAXIdentifier=com.fishco.keydetector;JucePlugin_AAXManufacturerCode=JucePlugin_ManufacturerCode;JucePlugin_AAXProductId=JucePlugin_PluginCode;JucePlugin_AAXCategory=0;JucePlugin_AAXDisableBypass=0;JucePlugin_AAXDisableMultiMono=0;JucePlugin_VSTNumMidiInputs=16;JucePlugin_VSTNumMidiOutputs=16;JucePlugin_Enable_ARA=0;JucePlugin_ARAFactoryID=\"com.fishco.keydetector.arafactory.0.1.0\";JucePlugin_ARADocumentArchiveID=\"com.fishco.keydetector.aradocumentarchive.1\";JucePlugin_ARACompatibleArchiveIDs=\"\";JucePlugin_ARAContentTypes=0;JucePlugin_ARATransformationFlags=0;JucePlugin_VST3CanReplaceVST2=0;JUCE_FORCE_USE_LEGACY_PARAM_IDS=0;JUCE_VST3_CAN_REPLACE_VST2=0;JUCE_MODULE_AVAILABLE_juce_audio_plugin_client=1;JUCE_MODULE_AVAILABLE_juce_audio_processors=1;JUCE_MODULE_AVAILABLE_juce_gui_extra=1;JUCE_MODULE_AVAILABLE_juce_gui_basics=1;JUCE_MODULE_AVAILABLE_juce_graphics=1;JUCE_MODULE_AVAILABLE_juce_events=1;JUCE_MODULE_AVAILABLE_juce_core=1;JUCE_MODULE_AVAILABLE_juce_data_structures=1;JUCE_MODULE_AVAILABLE_juce_audio_basics=1;JUCE_MODULE_AVAILABLE_juce_audio_devices=1;JUCE_MODULE_AVAILABLE_juce_audio_formats=1;JUCE_MODULE_AVAILABLE_juce_dsp=1;JUCE_STANDALONE_APPLICATION=JucePlugin_Build_Standalone;JucePlugin_Build_AU=0;JucePlugin_Build_AUv3=0;JucePlugin_Build_AAX=0;JucePlugin_Build_LV2=0;JucePlugin_Build_Standalone=0;JucePlugin_Build_Unity=0;JucePlugin_Build_VST=0;JucePlugin_Build_VST3=1;CMAKE_INTDIR=\"MinSizeRel\";KeyDetector_VST3_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\AlpacaBarn\Tools\keydetector_vst3\build\KeyDetector_artefacts\JuceLibraryCode;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\VST3_SDK;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\lv2;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\serd;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\sord;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\sord\src;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\sratom;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\lilv;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\lilv\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\AlpacaBarn\Tools\keydetector_vst3\build\KeyDetector_artefacts\JuceLibraryCode;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\VST3_SDK;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\lv2;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\serd;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\sord;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\sord\src;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\sratom;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\lilv;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\lilv\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message>	</Message>
+      <Command>setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E echo "removing moduleinfo.json"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E remove -f D:/AlpacaBarn/Tools/keydetector_vst3/build/KeyDetector_artefacts/MinSizeRel/VST3/KeyDetector.vst3/Contents/moduleinfo.json D:/AlpacaBarn/Tools/keydetector_vst3/build/KeyDetector_artefacts/MinSizeRel/VST3/KeyDetector.vst3/Contents/Resources/moduleinfo.json
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E echo "creating D:/AlpacaBarn/Tools/keydetector_vst3/build/KeyDetector_artefacts/MinSizeRel/VST3/KeyDetector.vst3/Contents/Resources/moduleinfo.json"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory D:/AlpacaBarn/Tools/keydetector_vst3/build/KeyDetector_artefacts/MinSizeRel/VST3/KeyDetector.vst3/Contents/Resources
+if %errorlevel% neq 0 goto :cmEnd
+MinSizeRel\juce_vst3_helper.exe -create -version 0.1.0 -path D:/AlpacaBarn/Tools/keydetector_vst3/build/KeyDetector_artefacts/MinSizeRel/VST3/KeyDetector.vst3 -output D:/AlpacaBarn/Tools/keydetector_vst3/build/KeyDetector_artefacts/MinSizeRel/VST3/KeyDetector.vst3/Contents/Resources/moduleinfo.json
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>KeyDetector_artefacts\MinSizeRel\KeyDetector_SharedCode.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_audio_plugin_client/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_audio_plugin_client/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_audio_processors/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_audio_processors/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_gui_extra/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_gui_extra/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_gui_basics/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_gui_basics/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_graphics/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_graphics/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_events/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_events/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_core/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_core/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_data_structures/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_data_structures/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_audio_basics/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_audio_basics/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_audio_devices/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_audio_devices/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_audio_formats/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_audio_formats/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_dsp/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_dsp/libs/VisualStudio2019/x64/MDd/$(Configuration);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>D:/AlpacaBarn/Tools/keydetector_vst3/build/KeyDetector_artefacts/MinSizeRel/VST3/KeyDetector.lib</ImportLibrary>
+      <ProgramDataBaseFile>D:/AlpacaBarn/Tools/keydetector_vst3/build/KeyDetector_artefacts/MinSizeRel/VST3/KeyDetector.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\AlpacaBarn\Tools\keydetector_vst3\build\KeyDetector_artefacts\JuceLibraryCode;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\VST3_SDK;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\lv2;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\serd;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\sord;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\sord\src;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\sratom;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\lilv;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\lilv\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;JUCE_GLOBAL_MODULE_SETTINGS_INCLUDED=1;NDEBUG=1;_NDEBUG=1;JucePlugin_IsSynth=0;JucePlugin_ManufacturerCode=0x59636d70;JucePlugin_Manufacturer="Fishco";JucePlugin_ManufacturerWebsite="";JucePlugin_ManufacturerEmail="";JucePlugin_PluginCode=0x4b796474;JucePlugin_ProducesMidiOutput=0;JucePlugin_IsMidiEffect=0;JucePlugin_WantsMidiInput=0;JucePlugin_EditorRequiresKeyboardFocus=0;JucePlugin_Name="KeyDetector";JucePlugin_Desc="KeyDetector";JucePlugin_Version=0.1.0;JucePlugin_VersionString="0.1.0";JucePlugin_VersionCode=0x100;JucePlugin_VSTUniqueID=JucePlugin_PluginCode;JucePlugin_VSTCategory=kPlugCategEffect;JucePlugin_Vst3Category="Fx";JucePlugin_AUMainType='aufx';JucePlugin_AUSubType=JucePlugin_PluginCode;JucePlugin_AUExportPrefix=KeyDetectorAU;JucePlugin_AUExportPrefixQuoted="KeyDetectorAU";JucePlugin_AUManufacturerCode=JucePlugin_ManufacturerCode;JucePlugin_CFBundleIdentifier=com.fishco.keydetector;JucePlugin_AAXIdentifier=com.fishco.keydetector;JucePlugin_AAXManufacturerCode=JucePlugin_ManufacturerCode;JucePlugin_AAXProductId=JucePlugin_PluginCode;JucePlugin_AAXCategory=0;JucePlugin_AAXDisableBypass=0;JucePlugin_AAXDisableMultiMono=0;JucePlugin_VSTNumMidiInputs=16;JucePlugin_VSTNumMidiOutputs=16;JucePlugin_Enable_ARA=0;JucePlugin_ARAFactoryID="com.fishco.keydetector.arafactory.0.1.0";JucePlugin_ARADocumentArchiveID="com.fishco.keydetector.aradocumentarchive.1";JucePlugin_ARACompatibleArchiveIDs="";JucePlugin_ARAContentTypes=0;JucePlugin_ARATransformationFlags=0;JucePlugin_VST3CanReplaceVST2=0;JUCE_FORCE_USE_LEGACY_PARAM_IDS=0;JUCE_VST3_CAN_REPLACE_VST2=0;JUCE_MODULE_AVAILABLE_juce_audio_plugin_client=1;JUCE_MODULE_AVAILABLE_juce_audio_processors=1;JUCE_MODULE_AVAILABLE_juce_gui_extra=1;JUCE_MODULE_AVAILABLE_juce_gui_basics=1;JUCE_MODULE_AVAILABLE_juce_graphics=1;JUCE_MODULE_AVAILABLE_juce_events=1;JUCE_MODULE_AVAILABLE_juce_core=1;JUCE_MODULE_AVAILABLE_juce_data_structures=1;JUCE_MODULE_AVAILABLE_juce_audio_basics=1;JUCE_MODULE_AVAILABLE_juce_audio_devices=1;JUCE_MODULE_AVAILABLE_juce_audio_formats=1;JUCE_MODULE_AVAILABLE_juce_dsp=1;JUCE_STANDALONE_APPLICATION=JucePlugin_Build_Standalone;JucePlugin_Build_AU=0;JucePlugin_Build_AUv3=0;JucePlugin_Build_AAX=0;JucePlugin_Build_LV2=0;JucePlugin_Build_Standalone=0;JucePlugin_Build_Unity=0;JucePlugin_Build_VST=0;JucePlugin_Build_VST3=1;CMAKE_INTDIR="RelWithDebInfo";KeyDetector_VST3_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;JUCE_GLOBAL_MODULE_SETTINGS_INCLUDED=1;NDEBUG=1;_NDEBUG=1;JucePlugin_IsSynth=0;JucePlugin_ManufacturerCode=0x59636d70;JucePlugin_Manufacturer=\"Fishco\";JucePlugin_ManufacturerWebsite=\"\";JucePlugin_ManufacturerEmail=\"\";JucePlugin_PluginCode=0x4b796474;JucePlugin_ProducesMidiOutput=0;JucePlugin_IsMidiEffect=0;JucePlugin_WantsMidiInput=0;JucePlugin_EditorRequiresKeyboardFocus=0;JucePlugin_Name=\"KeyDetector\";JucePlugin_Desc=\"KeyDetector\";JucePlugin_Version=0.1.0;JucePlugin_VersionString=\"0.1.0\";JucePlugin_VersionCode=0x100;JucePlugin_VSTUniqueID=JucePlugin_PluginCode;JucePlugin_VSTCategory=kPlugCategEffect;JucePlugin_Vst3Category=\"Fx\";JucePlugin_AUMainType='aufx';JucePlugin_AUSubType=JucePlugin_PluginCode;JucePlugin_AUExportPrefix=KeyDetectorAU;JucePlugin_AUExportPrefixQuoted=\"KeyDetectorAU\";JucePlugin_AUManufacturerCode=JucePlugin_ManufacturerCode;JucePlugin_CFBundleIdentifier=com.fishco.keydetector;JucePlugin_AAXIdentifier=com.fishco.keydetector;JucePlugin_AAXManufacturerCode=JucePlugin_ManufacturerCode;JucePlugin_AAXProductId=JucePlugin_PluginCode;JucePlugin_AAXCategory=0;JucePlugin_AAXDisableBypass=0;JucePlugin_AAXDisableMultiMono=0;JucePlugin_VSTNumMidiInputs=16;JucePlugin_VSTNumMidiOutputs=16;JucePlugin_Enable_ARA=0;JucePlugin_ARAFactoryID=\"com.fishco.keydetector.arafactory.0.1.0\";JucePlugin_ARADocumentArchiveID=\"com.fishco.keydetector.aradocumentarchive.1\";JucePlugin_ARACompatibleArchiveIDs=\"\";JucePlugin_ARAContentTypes=0;JucePlugin_ARATransformationFlags=0;JucePlugin_VST3CanReplaceVST2=0;JUCE_FORCE_USE_LEGACY_PARAM_IDS=0;JUCE_VST3_CAN_REPLACE_VST2=0;JUCE_MODULE_AVAILABLE_juce_audio_plugin_client=1;JUCE_MODULE_AVAILABLE_juce_audio_processors=1;JUCE_MODULE_AVAILABLE_juce_gui_extra=1;JUCE_MODULE_AVAILABLE_juce_gui_basics=1;JUCE_MODULE_AVAILABLE_juce_graphics=1;JUCE_MODULE_AVAILABLE_juce_events=1;JUCE_MODULE_AVAILABLE_juce_core=1;JUCE_MODULE_AVAILABLE_juce_data_structures=1;JUCE_MODULE_AVAILABLE_juce_audio_basics=1;JUCE_MODULE_AVAILABLE_juce_audio_devices=1;JUCE_MODULE_AVAILABLE_juce_audio_formats=1;JUCE_MODULE_AVAILABLE_juce_dsp=1;JUCE_STANDALONE_APPLICATION=JucePlugin_Build_Standalone;JucePlugin_Build_AU=0;JucePlugin_Build_AUv3=0;JucePlugin_Build_AAX=0;JucePlugin_Build_LV2=0;JucePlugin_Build_Standalone=0;JucePlugin_Build_Unity=0;JucePlugin_Build_VST=0;JucePlugin_Build_VST3=1;CMAKE_INTDIR=\"RelWithDebInfo\";KeyDetector_VST3_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\AlpacaBarn\Tools\keydetector_vst3\build\KeyDetector_artefacts\JuceLibraryCode;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\VST3_SDK;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\lv2;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\serd;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\sord;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\sord\src;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\sratom;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\lilv;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\lilv\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\AlpacaBarn\Tools\keydetector_vst3\build\KeyDetector_artefacts\JuceLibraryCode;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\VST3_SDK;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\lv2;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\serd;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\sord;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\sord\src;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\sratom;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\lilv;D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_processors\format_types\LV2_SDK\lilv\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message>	</Message>
+      <Command>setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E echo "removing moduleinfo.json"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E remove -f D:/AlpacaBarn/Tools/keydetector_vst3/build/KeyDetector_artefacts/RelWithDebInfo/VST3/KeyDetector.vst3/Contents/moduleinfo.json D:/AlpacaBarn/Tools/keydetector_vst3/build/KeyDetector_artefacts/RelWithDebInfo/VST3/KeyDetector.vst3/Contents/Resources/moduleinfo.json
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E echo "creating D:/AlpacaBarn/Tools/keydetector_vst3/build/KeyDetector_artefacts/RelWithDebInfo/VST3/KeyDetector.vst3/Contents/Resources/moduleinfo.json"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory D:/AlpacaBarn/Tools/keydetector_vst3/build/KeyDetector_artefacts/RelWithDebInfo/VST3/KeyDetector.vst3/Contents/Resources
+if %errorlevel% neq 0 goto :cmEnd
+RelWithDebInfo\juce_vst3_helper.exe -create -version 0.1.0 -path D:/AlpacaBarn/Tools/keydetector_vst3/build/KeyDetector_artefacts/RelWithDebInfo/VST3/KeyDetector.vst3 -output D:/AlpacaBarn/Tools/keydetector_vst3/build/KeyDetector_artefacts/RelWithDebInfo/VST3/KeyDetector.vst3/Contents/Resources/moduleinfo.json
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>KeyDetector_artefacts\RelWithDebInfo\KeyDetector_SharedCode.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_audio_plugin_client/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_audio_plugin_client/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_audio_processors/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_audio_processors/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_gui_extra/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_gui_extra/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_gui_basics/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_gui_basics/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_graphics/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_graphics/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_events/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_events/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_core/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_core/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_data_structures/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_data_structures/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_audio_basics/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_audio_basics/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_audio_devices/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_audio_devices/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_audio_formats/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_audio_formats/libs/VisualStudio2019/x64/MDd/$(Configuration);D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_dsp/libs/VisualStudio2019/x64/MDd;D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/modules/juce_dsp/libs/VisualStudio2019/x64/MDd/$(Configuration);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>D:/AlpacaBarn/Tools/keydetector_vst3/build/KeyDetector_artefacts/RelWithDebInfo/VST3/KeyDetector.lib</ImportLibrary>
+      <ProgramDataBaseFile>D:/AlpacaBarn/Tools/keydetector_vst3/build/KeyDetector_artefacts/RelWithDebInfo/VST3/KeyDetector.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\AlpacaBarn\Tools\keydetector_vst3\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule D:/AlpacaBarn/Tools/keydetector_vst3/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/AlpacaBarn/Tools/keydetector_vst3 -BD:/AlpacaBarn/Tools/keydetector_vst3/build --check-stamp-file D:/AlpacaBarn/Tools/keydetector_vst3/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Program Files\CMake\share\cmake-3.28\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CheckIncludeFile.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\FindThreads.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Internal\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Platform\WindowsPaths.cmake;D:\AlpacaBarn\Tools\keydetector_vst3\build\CMakeFiles\3.28.3\CMakeCCompiler.cmake;D:\AlpacaBarn\Tools\keydetector_vst3\build\CMakeFiles\3.28.3\CMakeCXXCompiler.cmake;D:\AlpacaBarn\Tools\keydetector_vst3\build\CMakeFiles\3.28.3\CMakeRCCompiler.cmake;D:\AlpacaBarn\Tools\keydetector_vst3\build\CMakeFiles\3.28.3\CMakeSystem.cmake;D:\AlpacaBarn\Tools\keydetector_vst3\build\CMakeFiles\cmake.verify_globs;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\AlpacaBarn\Tools\keydetector_vst3\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule D:/AlpacaBarn/Tools/keydetector_vst3/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/AlpacaBarn/Tools/keydetector_vst3 -BD:/AlpacaBarn/Tools/keydetector_vst3/build --check-stamp-file D:/AlpacaBarn/Tools/keydetector_vst3/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Program Files\CMake\share\cmake-3.28\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CheckIncludeFile.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\FindThreads.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Internal\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Platform\WindowsPaths.cmake;D:\AlpacaBarn\Tools\keydetector_vst3\build\CMakeFiles\3.28.3\CMakeCCompiler.cmake;D:\AlpacaBarn\Tools\keydetector_vst3\build\CMakeFiles\3.28.3\CMakeCXXCompiler.cmake;D:\AlpacaBarn\Tools\keydetector_vst3\build\CMakeFiles\3.28.3\CMakeRCCompiler.cmake;D:\AlpacaBarn\Tools\keydetector_vst3\build\CMakeFiles\3.28.3\CMakeSystem.cmake;D:\AlpacaBarn\Tools\keydetector_vst3\build\CMakeFiles\cmake.verify_globs;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\AlpacaBarn\Tools\keydetector_vst3\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule D:/AlpacaBarn/Tools/keydetector_vst3/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/AlpacaBarn/Tools/keydetector_vst3 -BD:/AlpacaBarn/Tools/keydetector_vst3/build --check-stamp-file D:/AlpacaBarn/Tools/keydetector_vst3/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Program Files\CMake\share\cmake-3.28\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CheckIncludeFile.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\FindThreads.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Internal\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Platform\WindowsPaths.cmake;D:\AlpacaBarn\Tools\keydetector_vst3\build\CMakeFiles\3.28.3\CMakeCCompiler.cmake;D:\AlpacaBarn\Tools\keydetector_vst3\build\CMakeFiles\3.28.3\CMakeCXXCompiler.cmake;D:\AlpacaBarn\Tools\keydetector_vst3\build\CMakeFiles\3.28.3\CMakeRCCompiler.cmake;D:\AlpacaBarn\Tools\keydetector_vst3\build\CMakeFiles\3.28.3\CMakeSystem.cmake;D:\AlpacaBarn\Tools\keydetector_vst3\build\CMakeFiles\cmake.verify_globs;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\AlpacaBarn\Tools\keydetector_vst3\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule D:/AlpacaBarn/Tools/keydetector_vst3/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/AlpacaBarn/Tools/keydetector_vst3 -BD:/AlpacaBarn/Tools/keydetector_vst3/build --check-stamp-file D:/AlpacaBarn/Tools/keydetector_vst3/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Program Files\CMake\share\cmake-3.28\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CheckIncludeFile.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\FindThreads.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Internal\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-3.28\Modules\Platform\WindowsPaths.cmake;D:\AlpacaBarn\Tools\keydetector_vst3\build\CMakeFiles\3.28.3\CMakeCCompiler.cmake;D:\AlpacaBarn\Tools\keydetector_vst3\build\CMakeFiles\3.28.3\CMakeCXXCompiler.cmake;D:\AlpacaBarn\Tools\keydetector_vst3\build\CMakeFiles\3.28.3\CMakeRCCompiler.cmake;D:\AlpacaBarn\Tools\keydetector_vst3\build\CMakeFiles\3.28.3\CMakeSystem.cmake;D:\AlpacaBarn\Tools\keydetector_vst3\build\CMakeFiles\cmake.verify_globs;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\AlpacaBarn\Tools\keydetector_vst3\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_plugin_client\juce_audio_plugin_client_AAX.cpp" />
+    <ClCompile Include="D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_plugin_client\juce_audio_plugin_client_AAX_utils.cpp" />
+    <ClCompile Include="D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_plugin_client\juce_audio_plugin_client_ARA.cpp" />
+    <ClCompile Include="D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_plugin_client\juce_audio_plugin_client_LV2.cpp" />
+    <ClCompile Include="D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_plugin_client\juce_audio_plugin_client_Standalone.cpp" />
+    <ClCompile Include="D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_plugin_client\juce_audio_plugin_client_Unity.cpp" />
+    <ClCompile Include="D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_plugin_client\juce_audio_plugin_client_VST2.cpp" />
+    <ClCompile Include="D:\AlpacaBarn\Tools\keydetector_vst3\JUCE\modules\juce_audio_plugin_client\juce_audio_plugin_client_VST3.cpp" />
+    <Object Include="D:\AlpacaBarn\Tools\keydetector_vst3\build\KeyDetector_rc_lib.dir\$(Configuration)\KeyDetector_resources.res" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="D:\AlpacaBarn\Tools\keydetector_vst3\build\ZERO_CHECK.vcxproj">
+      <Project>{67A78BA3-4370-340E-801E-36B01B68ACE8}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="D:\AlpacaBarn\Tools\keydetector_vst3\build\KeyDetector.vcxproj">
+      <Project>{6E0602DE-8A8C-3A6E-A9A5-BDF640731A0C}</Project>
+      <Name>KeyDetector</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\AlpacaBarn\Tools\keydetector_vst3\build\KeyDetector_rc_lib.vcxproj">
+      <Project>{BC667C8C-17A2-3762-97B9-F20155FE0B51}</Project>
+      <Name>KeyDetector_rc_lib</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="D:\AlpacaBarn\Tools\keydetector_vst3\build\juce_vst3_helper.vcxproj">
+      <Project>{180BB48D-731B-32C7-9EC4-A757D8BCD674}</Project>
+      <Name>juce_vst3_helper</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

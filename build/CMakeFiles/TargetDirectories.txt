@@ -1,0 +1,13 @@
+D:/AlpacaBarn/Tools/keydetector_vst3/build/CMakeFiles/KeyDetector.dir
+D:/AlpacaBarn/Tools/keydetector_vst3/build/CMakeFiles/KeyDetector_All.dir
+D:/AlpacaBarn/Tools/keydetector_vst3/build/CMakeFiles/KeyDetector_VST3.dir
+D:/AlpacaBarn/Tools/keydetector_vst3/build/CMakeFiles/juce_vst3_helper.dir
+D:/AlpacaBarn/Tools/keydetector_vst3/build/CMakeFiles/KeyDetector_rc_lib.dir
+D:/AlpacaBarn/Tools/keydetector_vst3/build/CMakeFiles/INSTALL.dir
+D:/AlpacaBarn/Tools/keydetector_vst3/build/CMakeFiles/ALL_BUILD.dir
+D:/AlpacaBarn/Tools/keydetector_vst3/build/CMakeFiles/ZERO_CHECK.dir
+D:/AlpacaBarn/Tools/keydetector_vst3/build/JUCE-build/CMakeFiles/INSTALL.dir
+D:/AlpacaBarn/Tools/keydetector_vst3/build/JUCE-build/CMakeFiles/ALL_BUILD.dir
+D:/AlpacaBarn/Tools/keydetector_vst3/build/JUCE-build/modules/CMakeFiles/INSTALL.dir
+D:/AlpacaBarn/Tools/keydetector_vst3/build/JUCE-build/extras/Build/CMakeFiles/INSTALL.dir
+D:/AlpacaBarn/Tools/keydetector_vst3/build/JUCE-build/extras/Build/juceaide/CMakeFiles/INSTALL.dir

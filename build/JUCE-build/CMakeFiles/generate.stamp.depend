@@ -1,0 +1,12 @@
+# CMake generation dependency list for this directory.
+C:/Program Files/CMake/share/cmake-3.28/Modules/BasicConfigVersion-ExactVersion.cmake.in
+C:/Program Files/CMake/share/cmake-3.28/Modules/CMakeDependentOption.cmake
+C:/Program Files/CMake/share/cmake-3.28/Modules/CMakePackageConfigHelpers.cmake
+C:/Program Files/CMake/share/cmake-3.28/Modules/WriteBasicConfigVersionFile.cmake
+D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/CMakeLists.txt
+D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/extras/Build/CMake/JUCECheckAtomic.cmake
+D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/extras/Build/CMake/JUCEConfig.cmake.in
+D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/extras/Build/CMake/JUCEHelperTargets.cmake
+D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/extras/Build/CMake/JUCEModuleSupport.cmake
+D:/AlpacaBarn/Tools/keydetector_vst3/JUCE/extras/Build/CMake/JUCEUtils.cmake
+D:/AlpacaBarn/Tools/keydetector_vst3/build/CMakeFiles/cmake.verify_globs

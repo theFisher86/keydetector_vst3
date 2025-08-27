@@ -1,0 +1,10 @@
+^D:\ALPACABARN\TOOLS\KEYDETECTOR_VST3\BUILD\CMAKEFILES\437D5DCBF8B47489830758D6785C7F18\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/AlpacaBarn/Tools/keydetector_vst3 -BD:/AlpacaBarn/Tools/keydetector_vst3/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/AlpacaBarn/Tools/keydetector_vst3/build/KeyDetector.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
